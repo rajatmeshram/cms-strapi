@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_social_profiles_social_profiles",
+  "info": {
+    "displayName": "social profiles"
+  },
+  "options": {},
+  "attributes": {
+    "social_icon": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

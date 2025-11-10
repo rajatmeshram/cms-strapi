@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_about_about_mes",
+  "info": {
+    "displayName": "About Me"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "descriptiom": {
+      "type": "text"
+    },
+    "title2": {
+      "type": "string"
+    },
+    "skills": {
+      "type": "component",
+      "component": "skills.skills",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

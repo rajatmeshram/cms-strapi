@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_technology_section_technology_sections",
+  "info": {
+    "displayName": "Technology Section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "Technology_list": {
+      "type": "component",
+      "component": "technology-list.technology-list",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_skills_skills",
+  "info": {
+    "displayName": "skills"
+  },
+  "options": {},
+  "attributes": {
+    "skill_name": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

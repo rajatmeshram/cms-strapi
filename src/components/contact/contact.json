@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_contact_contacts",
+  "info": {
+    "displayName": "Contact"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "btn1_text": {
+      "type": "string"
+    },
+    "btn1_url": {
+      "type": "string"
+    },
+    "btn2_text": {
+      "type": "string"
+    },
+    "btn2_url": {
+      "type": "string"
+    },
+    "copywright": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

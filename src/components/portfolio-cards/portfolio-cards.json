@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_portfolio_cards_portfolio_cards",
+  "info": {
+    "displayName": "Portfolio Cards"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "description": {
+      "type": "text"
+    },
+    "btn_text": {
+      "type": "string"
+    },
+    "btn_url": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

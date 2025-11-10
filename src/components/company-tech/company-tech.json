@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_company_tech_company_teches",
+  "info": {
+    "displayName": "company tech"
+  },
+  "options": {},
+  "attributes": {
+    "tech": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_work_history_work_data",
+  "info": {
+    "displayName": "work data"
+  },
+  "options": {},
+  "attributes": {
+    "work_history": {
+      "type": "component",
+      "component": "work-history.work-history",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

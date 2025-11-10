@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_quote_slider_quote_sliders",
+  "info": {
+    "displayName": "Quote Slider"
+  },
+  "options": {},
+  "attributes": {
+    "quotes": {
+      "type": "string"
+    },
+    "author": {
+      "type": "string"
+    },
+    "designation": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

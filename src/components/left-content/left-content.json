@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_left_content_left_contents",
+  "info": {
+    "displayName": "Left Content"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "descriptiom": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

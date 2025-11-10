@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_resposibility_resposibilities",
+  "info": {
+    "displayName": "resposibility"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

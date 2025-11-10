@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_project_cards_projects_cards",
+  "info": {
+    "displayName": "Projects_Cards"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "btn_text": {
+      "type": "string"
+    },
+    "btn_url": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

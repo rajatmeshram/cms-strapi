@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_portfolio_portfolios",
+  "info": {
+    "displayName": "Portfolio"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "portfoliocards": {
+      "type": "component",
+      "component": "portfolio-cards.portfolio-cards",
+      "repeatable": true
+    },
+    "technology_section": {
+      "type": "component",
+      "component": "technology-section.technology-section",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

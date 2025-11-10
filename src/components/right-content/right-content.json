@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_right_content_right_contents",
+  "info": {
+    "displayName": "Right Content"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "descriptiom": {
+      "type": "text"
+    },
+    "btn1_text": {
+      "type": "string"
+    },
+    "btn1_url": {
+      "type": "string"
+    },
+    "bt2_text": {
+      "type": "string"
+    },
+    "btn2_url": {
+      "type": "string"
+    },
+    "social_profiles": {
+      "type": "component",
+      "component": "social-profiles.social-profiles",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

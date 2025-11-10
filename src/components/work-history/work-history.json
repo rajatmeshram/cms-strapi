@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_work_history_work_histories",
+  "info": {
+    "displayName": "work-history"
+  },
+  "options": {},
+  "attributes": {
+    "Company": {
+      "type": "string"
+    },
+    "designation": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string"
+    },
+    "comp_tech": {
+      "type": "component",
+      "component": "company-tech.company-tech",
+      "repeatable": true
+    },
+    "resposibility": {
+      "type": "component",
+      "component": "resposibility.resposibility",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

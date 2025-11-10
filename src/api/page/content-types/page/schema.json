@@ -1,0 +1,53 @@
+{
+  "kind": "singleType",
+  "collectionName": "pages",
+  "info": {
+    "singularName": "page",
+    "pluralName": "pages",
+    "displayName": "Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    },
+    "Quote_slider": {
+      "type": "component",
+      "component": "quote-slider.quote-slider",
+      "repeatable": true
+    },
+    "left_Content": {
+      "type": "component",
+      "component": "left-content.left-content",
+      "repeatable": false
+    },
+    "right_content": {
+      "type": "component",
+      "component": "right-content.right-content",
+      "repeatable": false
+    },
+    "about": {
+      "type": "component",
+      "component": "about.about-me",
+      "repeatable": false
+    },
+    "history": {
+      "type": "component",
+      "component": "work-history.work-data",
+      "repeatable": false
+    },
+    "Portfolio": {
+      "type": "component",
+      "component": "portfolio.portfolio",
+      "repeatable": false
+    },
+    "contact": {
+      "type": "component",
+      "component": "contact.contact",
+      "repeatable": false
+    }
+  }
+}
